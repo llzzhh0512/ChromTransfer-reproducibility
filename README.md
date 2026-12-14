@@ -23,14 +23,7 @@ chromtransfer-reproducibility/
 
 From this directory (or from `notebooks/`):
 
-1. Optional rebuild of `input/` from `source/`:
-
-```bash
-python prepare_inputs.py
-# or open notebooks/00_prepare_inputs.ipynb and run all cells
-```
-
-2. Open and run the figure notebooks under `notebooks/`:
+1. Open and run the figure notebooks under `notebooks/`:
 
 | Notebook | Content |
 |---|---|
