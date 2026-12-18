@@ -1,6 +1,6 @@
 # ChromTransfer reproducibility package
 
-Minimal package for regenerating the 393-pair paper figures and documenting
+Minimal package for regenerating the paper figures and documenting
 the original 124-feature computation notebooks.
 
 ## Layout
@@ -9,7 +9,6 @@ the original 124-feature computation notebooks.
 chromtransfer-reproducibility/
   paths.py                 # package-root helper (no hard-coded redo path required)
   prepare_inputs.py        # build input/ tables (synced with notebooks/00_prepare_inputs.ipynb)
-  removed_pairs.csv        # 32 TF pairs + chromatin columns removed from the 425 set
   notebooks/               # figure notebooks only (no twin .py scripts)
   input/                   # tables consumed by the figure notebooks
     ig/                    # precomputed Integrated Gradients summaries
